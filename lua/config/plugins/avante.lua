@@ -1,0 +1,65 @@
+return {}
+-- return {
+--   "yetone/avante.nvim",
+--   build = vim.fn.has("win32") ~= 0
+--   and "powershell -ExecutionPolicy Bypass -File Build.ps1 -BuildFromSource false"
+--   or "make",
+--   event = "VeryLazy",
+--   lazy = false,
+--   version = false,
+--   opts = {
+--     provider = "ollama",
+--     ---@type table<string, AvanteProvider>
+--     providers = {
+--       ollama = {
+--         __inherited_from = "openai", -- Essential for tool-calling logic
+--         api_key_name = "",
+--         endpoint = "http://192.168.0.185:11434/v1", -- Use the OpenAI-compatible path
+--         model = "qwen2.5-coder:7b",
+--         timeout = 60000,
+--         temperature = 0,
+--         max_tokens = 4096,
+--         -- DO NOT include the "Do not use tools" system prompt here.
+--         -- Avante will inject its own instructions to handle code editing.
+--       },
+--     },
+--   },
+--   dependencies = {
+--     "nvim-lua/plenary.nvim",
+--     "MunifTanjim/nui.nvim",
+--     --- The below dependencies are optional,
+--     "nvim-mini/mini.pick",           -- for file_selector provider mini.pick
+--     "nvim-telescope/telescope.nvim", -- for file_selector provider telescope
+--     "hrsh7th/nvim-cmp",              -- autocompletion for avante commands and mentions
+--     "ibhagwan/fzf-lua",              -- for file_selector provider fzf
+--     "stevearc/dressing.nvim",        -- for input provider dressing
+--     "folke/snacks.nvim",             -- for input provider snacks
+--     "nvim-tree/nvim-web-devicons",   -- or echasnovski/mini.icons
+--     "zbirenbaum/copilot.lua",        -- for providers='copilot'
+--     {
+--       -- support for image pasting
+--       "HakonHarnes/img-clip.nvim",
+--       event = "VeryLazy",
+--       opts = {
+--         -- recommended settings
+--         default = {
+--           embed_image_as_base64 = false,
+--           prompt_for_file_name = false,
+--           drag_and_drop = {
+--             insert_mode = true,
+--           },
+--           -- required for Windows users
+--           use_absolute_path = true,
+--         },
+--       },
+--     },
+--     {
+--       -- Make sure to set this up properly if you have lazy=true
+--       'MeanderingProgrammer/render-markdown.nvim',
+--       opts = {
+--         file_types = { "markdown", "Avante" },
+--       },
+--       ft = { "markdown", "Avante" },
+--     },
+--   },
+-- }
